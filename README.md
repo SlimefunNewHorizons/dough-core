@@ -27,9 +27,9 @@
 
 > ### 🏰 Join the Official DrakesCraft Community!
 > 
-> * 🎮 **Server IP**: `play.drakescraft.net` *(Java 1.21.11 & Bedrock)*
+> * 🎮 **Server IP**: `mc.drakescraft.cl` *(Java 1.21.11 & Bedrock)*
 > * 💬 **Official Discord**: [discord.gg/drakescraft](https://discord.gg/rv3vtXZTk7)
-> * 🌐 **Web & Guide**: [drakescraft.net](https://drakescraft.net) — 🛒 **Store**: [tienda.drakescraft.net](https://tienda.drakescraft.net)
+> * 🌐 **Web & Guide**: [web.drakescraft.cl](https://web.drakescraft.cl) — 🛒 **Store**: [web.drakescraft.cl/store](https://web.drakescraft.cl/store.html)
 > 
 > *Play with this addon and 80+ more optimized expansions live on our technical survival network!*
 
